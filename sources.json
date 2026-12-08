@@ -39,6 +39,14 @@
     "sha256": "67af0c64fa401b41aa97ce7bb03caaedf5e3babdfa0dc8ba51a8602a1159db8b",
     "bytes": 178926
   },
+  "UniversalDependencies/UD_Kiche-IU": {
+    "id": "UniversalDependencies/UD_Kiche-IU",
+    "name": "UniversalDependencies/UD_Kiche-IU",
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Kiche-IU/59adf944c31690dbd4747a0e359c53c10ef9861e/quc_iu-ud-test.conllu",
+    "license": "CC-BY-SA-4.0",
+    "sha256": "6cfc2c60d9d59453601f15fa42ba85dbadeb65e11f76da26c84257a2c6c11560",
+    "bytes": 843652
+  },
   "UniversalDependencies/UD_Makurap-TuDeT": {
     "id": "UniversalDependencies/UD_Makurap-TuDeT",
     "name": "UniversalDependencies/UD_Makurap-TuDeT",
@@ -71,6 +79,38 @@
     "sha256": "3b0582646fbb08ce460fba26493411d00af292eafc1a7f1d3fd01d6ff20f595b",
     "bytes": 324667
   },
+  "UniversalDependencies/UD_Western_Sierra_Puebla_Nahuatl-MesoTree": {
+    "id": "UniversalDependencies/UD_Western_Sierra_Puebla_Nahuatl-MesoTree",
+    "name": "UniversalDependencies/UD_Western_Sierra_Puebla_Nahuatl-MesoTree",
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Western_Sierra_Puebla_Nahuatl-MesoTree/4d846845d2bc1e86c221471a63f54426f9695c7c/nhi_mesotree-ud-test.conllu",
+    "license": "CC-BY-SA-4.0",
+    "sha256": "db6c6986f9dfa3ae8c3fb08f2f529fbc95b030bd5a1a3a41b2d48b6fbaca047c",
+    "bytes": 2419069
+  },
+  "UniversalDependencies/UD_Yupik-SLI": {
+    "id": "UniversalDependencies/UD_Yupik-SLI",
+    "name": "UniversalDependencies/UD_Yupik-SLI",
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Yupik-SLI/9e34df7c29b36f97beb848b6920f926efe6a5407/ess_sli-ud-test.conllu",
+    "license": "CC-BY-SA-4.0",
+    "sha256": "de18fd65be666e704261114df25d6434af69df418ace09e0d357fc7a3fd7a936",
+    "bytes": 242676
+  },
+  "apertium-quc-lexc": {
+    "id": "apertium-quc-lexc",
+    "name": "apertium/apertium-quc",
+    "url": "https://raw.githubusercontent.com/apertium/apertium-quc/2af33808e732978a07ff3ae5fd6488052cb690ad/apertium-quc.quc.lexc",
+    "license": "GPL-3.0",
+    "sha256": "3656a5c81d7900bd2dd1dc5402a9a06c82a700b26fcf0e9bb18cd4659be19d8f",
+    "bytes": 417511
+  },
+  "apertium-yua-lexc": {
+    "id": "apertium-yua-lexc",
+    "name": "apertium/apertium-yua",
+    "url": "https://raw.githubusercontent.com/apertium/apertium-yua/bc2b82dad7c66c524c367f539de6a6ebc5bf1765/apertium-yua.yua.lexc",
+    "license": "GPL-3.0",
+    "sha256": "10d1ee215eb758ca4488f0267ee8b5d339908d8ef9f48df06745871e0df8d372",
+    "bytes": 53829
+  },
   "en-wiktionary": {
     "id": "en-wiktionary",
     "name": "English Wiktionary (MediaWiki API)",
@@ -78,6 +118,126 @@
     "license": "CC-BY-SA-4.0",
     "sha256": "0ccccf9cc7da9081b488713d97d43fe4cc02ab1cd9d639c7a1b216293d299763",
     "bytes": 12
+  },
+  "giellalt-kal-nouns": {
+    "id": "giellalt-kal-nouns",
+    "name": "giellalt/lang-kal",
+    "url": "https://raw.githubusercontent.com/giellalt/lang-kal/0e45f0b0432b193b0797cdbe00bfce60edfa9bfc/src/fst/morphology/stems/nouns.lexc",
+    "license": "GPL-3.0",
+    "sha256": "6a76d758b59b2c10f290b2f18057922403428bc7eb53fb9d07a06988a27b2f93",
+    "bytes": 601022
+  },
+  "giellalt-kal-numerals": {
+    "id": "giellalt-kal-numerals",
+    "name": "giellalt/lang-kal",
+    "url": "https://raw.githubusercontent.com/giellalt/lang-kal/0e45f0b0432b193b0797cdbe00bfce60edfa9bfc/src/fst/morphology/stems/numerals.lexc",
+    "license": "GPL-3.0",
+    "sha256": "d2b00bebf06304746092fb68cf62789bd3b1b0922565bf36b1cceb787a59fc3f",
+    "bytes": 11516
+  },
+  "giellalt-kal-particles": {
+    "id": "giellalt-kal-particles",
+    "name": "giellalt/lang-kal",
+    "url": "https://raw.githubusercontent.com/giellalt/lang-kal/0e45f0b0432b193b0797cdbe00bfce60edfa9bfc/src/fst/morphology/stems/particles.lexc",
+    "license": "GPL-3.0",
+    "sha256": "bc5168646306b1c60c29c1b67a0ab0b23452275adbff08fe1a7b7a999759a105",
+    "bytes": 29815
+  },
+  "giellalt-kal-pronouns": {
+    "id": "giellalt-kal-pronouns",
+    "name": "giellalt/lang-kal",
+    "url": "https://raw.githubusercontent.com/giellalt/lang-kal/0e45f0b0432b193b0797cdbe00bfce60edfa9bfc/src/fst/morphology/stems/pronouns.lexc",
+    "license": "GPL-3.0",
+    "sha256": "fedfa59350f1dc99d4bc1608e54d05d896d7c34fe6b39db272a90a3ea2dc8296",
+    "bytes": 68653
+  },
+  "giellalt-kal-proper": {
+    "id": "giellalt-kal-proper",
+    "name": "giellalt/lang-kal",
+    "url": "https://raw.githubusercontent.com/giellalt/lang-kal/0e45f0b0432b193b0797cdbe00bfce60edfa9bfc/src/fst/morphology/stems/propernouns.lexc",
+    "license": "GPL-3.0",
+    "sha256": "65c45f038c6ae9ad61d9d74e8866881ad0271e50f3247c28119f9f93dd5de81e",
+    "bytes": 710528
+  },
+  "giellalt-lut-adj": {
+    "id": "giellalt-lut-adj",
+    "name": "giellalt/lang-lut",
+    "url": "https://raw.githubusercontent.com/giellalt/lang-lut/d45d8affd474e5fea15c527d6e3d00da446b3e5e/src/fst/morphology/stems/adjectives.lexc",
+    "license": "LGPL-3.0",
+    "sha256": "c4cc320685f21a61890f7c184e0aa191c501a6a61615819edc50e63176dc52ad",
+    "bytes": 1732
+  },
+  "giellalt-lut-adp": {
+    "id": "giellalt-lut-adp",
+    "name": "giellalt/lang-lut",
+    "url": "https://raw.githubusercontent.com/giellalt/lang-lut/d45d8affd474e5fea15c527d6e3d00da446b3e5e/src/fst/morphology/stems/adpositions.lexc",
+    "license": "LGPL-3.0",
+    "sha256": "e0dc4b5f1f175f29e0edb1fab251b92364a39e333e656c31b2f0434e327965ab",
+    "bytes": 296
+  },
+  "giellalt-lut-adv": {
+    "id": "giellalt-lut-adv",
+    "name": "giellalt/lang-lut",
+    "url": "https://raw.githubusercontent.com/giellalt/lang-lut/d45d8affd474e5fea15c527d6e3d00da446b3e5e/src/fst/morphology/stems/adverbs.lexc",
+    "license": "LGPL-3.0",
+    "sha256": "0d81df0bd78808032f9841228af60f06e345d564ff2c9daa116847816b787522",
+    "bytes": 2911
+  },
+  "giellalt-lut-conj": {
+    "id": "giellalt-lut-conj",
+    "name": "giellalt/lang-lut",
+    "url": "https://raw.githubusercontent.com/giellalt/lang-lut/d45d8affd474e5fea15c527d6e3d00da446b3e5e/src/fst/morphology/stems/conjunctors.lexc",
+    "license": "LGPL-3.0",
+    "sha256": "d92507dae380e56dd733f94236b1d1f25974d1119db098f0bcb689ddc7ec7b63",
+    "bytes": 257
+  },
+  "giellalt-lut-ij": {
+    "id": "giellalt-lut-ij",
+    "name": "giellalt/lang-lut",
+    "url": "https://raw.githubusercontent.com/giellalt/lang-lut/d45d8affd474e5fea15c527d6e3d00da446b3e5e/src/fst/morphology/stems/interjections.lexc",
+    "license": "LGPL-3.0",
+    "sha256": "36866c4159898663cfbfcb39ecf32ebe0e808b5831e822d622153fc23fc857d1",
+    "bytes": 388
+  },
+  "giellalt-lut-newwords": {
+    "id": "giellalt-lut-newwords",
+    "name": "giellalt/lang-lut",
+    "url": "https://raw.githubusercontent.com/giellalt/lang-lut/d45d8affd474e5fea15c527d6e3d00da446b3e5e/src/fst/morphology/stems/nouns_newwords.lexc",
+    "license": "LGPL-3.0",
+    "sha256": "9151b0b7926ef2f538047746e0dcfa9e30340a90fc85954fae84716f6474a8da",
+    "bytes": 488
+  },
+  "giellalt-lut-nouns": {
+    "id": "giellalt-lut-nouns",
+    "name": "giellalt/lang-lut",
+    "url": "https://raw.githubusercontent.com/giellalt/lang-lut/d45d8affd474e5fea15c527d6e3d00da446b3e5e/src/fst/morphology/stems/nouns.lexc",
+    "license": "LGPL-3.0",
+    "sha256": "e8fdd21a61a6d8d5f5a18d36ad911a262c2ad80b3312d2cee03b1a0bca40b7ea",
+    "bytes": 28741
+  },
+  "giellalt-lut-num": {
+    "id": "giellalt-lut-num",
+    "name": "giellalt/lang-lut",
+    "url": "https://raw.githubusercontent.com/giellalt/lang-lut/d45d8affd474e5fea15c527d6e3d00da446b3e5e/src/fst/morphology/stems/numerals.lexc",
+    "license": "LGPL-3.0",
+    "sha256": "4956446e67552785c8b3d2f89bc5da2a985806ad23aa9172ee08cfd61f20e8fb",
+    "bytes": 1454
+  },
+  "giellalt-lut-pron": {
+    "id": "giellalt-lut-pron",
+    "name": "giellalt/lang-lut",
+    "url": "https://raw.githubusercontent.com/giellalt/lang-lut/d45d8affd474e5fea15c527d6e3d00da446b3e5e/src/fst/morphology/stems/pronouns.lexc",
+    "license": "LGPL-3.0",
+    "sha256": "cb5bb8bb0156a39ef23ed7900ad3773f37c1a16bd22d9917cc7ccba20f0c1992",
+    "bytes": 1854
+  },
+  "giellalt-lut-proper": {
+    "id": "giellalt-lut-proper",
+    "name": "giellalt/lang-lut",
+    "url": "https://raw.githubusercontent.com/giellalt/lang-lut/d45d8affd474e5fea15c527d6e3d00da446b3e5e/src/fst/morphology/stems/propernouns.lexc",
+    "license": "LGPL-3.0",
+    "sha256": "3ef1eb3dd64412bef04fe3ba11383a377c1af8c7fd70efe42e887fadfe541743",
+    "bytes": 485
   },
   "ids-forms": {
     "id": "ids-forms",
@@ -118,6 +278,14 @@
     "license": "CC-BY-SA-4.0",
     "sha256": "0ccccf9cc7da9081b488713d97d43fe4cc02ab1cd9d639c7a1b216293d299763",
     "bytes": 12
+  },
+  "unimorph/nav": {
+    "id": "unimorph/nav",
+    "name": "unimorph/nav",
+    "url": "https://raw.githubusercontent.com/unimorph/nav/7ca00e86d03bbd3aaedd5291c53b3813ef521832/nav",
+    "license": "CC-BY-SA-3.0",
+    "sha256": "3d0493e97430295757826bd72170e8ad241d9f116977387795b65e8ab93b0920",
+    "bytes": 511556
   },
   "wikimedia-incubator": {
     "id": "wikimedia-incubator",

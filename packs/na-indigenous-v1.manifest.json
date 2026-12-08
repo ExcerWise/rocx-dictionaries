@@ -1,0 +1,481 @@
+{
+  "id": "pack-na-indigenous",
+  "version": 1,
+  "displayName": "North American Indigenous Languages (29 languages)",
+  "licenseSummary": "CC-BY-4.0 / CC-BY-SA-3.0 / CC-BY-SA-4.0 / GPL-3.0 / LGPL-3.0",
+  "languageCount": 29,
+  "totalWords": 109108,
+  "members": [
+    {
+      "language": "akz-US",
+      "displayName": "Alabama (Core Lexicon)",
+      "nativeName": "Albaamo innaaɬiilka",
+      "family": "Muskogean",
+      "tier": "core",
+      "wordCount": 307,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "English Wiktionary"
+      ],
+      "affFile": "akz-US.aff",
+      "dicFile": "akz-US.dic",
+      "affSha256": "d7cbb8136340508390623c5a29b8a077fc3a1d534fba88e7868c81b9a1a44b7b",
+      "dicSha256": "655dd35b9506b63b5eca7241e2c6db8a682a10ec05f707b409fd2a92097a9346"
+    },
+    {
+      "language": "apw-US",
+      "displayName": "Western Apache",
+      "nativeName": "Ndee biyáti'",
+      "family": "Athabaskan (Na-Dene)",
+      "tier": "standard",
+      "wordCount": 564,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "English Wiktionary"
+      ],
+      "affFile": "apw-US.aff",
+      "dicFile": "apw-US.dic",
+      "affSha256": "f30aaa6b8df59e640d01d375f5d1afe3281688f85dc44efc16f8f131a1311208",
+      "dicSha256": "9ad16823f0708972af5556fbed2b4488c5a7f082047949c0efbf2757ba0784f7"
+    },
+    {
+      "language": "azz-MX",
+      "displayName": "Highland Puebla Nahuatl",
+      "nativeName": "Masehualtajtol",
+      "family": "Uto-Aztecan",
+      "tier": "standard",
+      "wordCount": 1743,
+      "license": "CC-BY-4.0",
+      "sources": [
+        "Intercontinental Dictionary Series (IDS)"
+      ],
+      "affFile": "azz-MX.aff",
+      "dicFile": "azz-MX.dic",
+      "affSha256": "290cde8766bbe877159bda86aef2776da66de08ad5e219324fcb1f0c3767cbea",
+      "dicSha256": "7f7ac2c3749f6e71ff945819ffef6b5a5e22f81c5420169a589c97be383bc6e1"
+    },
+    {
+      "language": "chl-US",
+      "displayName": "Cahuilla",
+      "nativeName": "Iviatim",
+      "family": "Uto-Aztecan",
+      "tier": "standard",
+      "wordCount": 513,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "English Wiktionary"
+      ],
+      "affFile": "chl-US.aff",
+      "dicFile": "chl-US.dic",
+      "affSha256": "ec191c43725eeae088a1934a7b92a42e846c6a5d3f9b4d93f9bd199c73b41edd",
+      "dicSha256": "7fe2cbcbbe2271a43e8ba09e241c02e6374451f34a39a5ca777c84f2f27f8be5"
+    },
+    {
+      "language": "cho-US",
+      "displayName": "Choctaw",
+      "nativeName": "Chahta Anumpa",
+      "family": "Muskogean",
+      "tier": "standard",
+      "wordCount": 690,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "English Wiktionary"
+      ],
+      "affFile": "cho-US.aff",
+      "dicFile": "cho-US.dic",
+      "affSha256": "5b0485f76d796401790a6ee57d05070ec922a3e2ac98d869651f0442b110adef",
+      "dicSha256": "c66d6e2afee79652ce09f93b439428d745ce44ef3431df96897cad7e6532e9da"
+    },
+    {
+      "language": "chr-US",
+      "displayName": "Cherokee",
+      "nativeName": "ᏣᎳᎩ ᎦᏬᏂᎯᏍᏗ",
+      "family": "Iroquoian",
+      "tier": "standard",
+      "wordCount": 2079,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "English Wiktionary"
+      ],
+      "affFile": "chr-US.aff",
+      "dicFile": "chr-US.dic",
+      "affSha256": "ff868fd498f7ae24a9f870b5673b082e28afdd4a78355be3508f194e10929f96",
+      "dicSha256": "904a092b16200f42a84e176704158a49f132a7a1393e3eaf7e0279dd59f830b9"
+    },
+    {
+      "language": "cic-US",
+      "displayName": "Chickasaw",
+      "nativeName": "Chikashshanompa'",
+      "family": "Muskogean",
+      "tier": "standard",
+      "wordCount": 971,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "English Wiktionary"
+      ],
+      "affFile": "cic-US.aff",
+      "dicFile": "cic-US.dic",
+      "affSha256": "7d4a68f741c2e01841081b402360411956270e321a94e1cab81b95b3fd1f32a0",
+      "dicSha256": "3bb2e73466f7b5a1f3eb6821595d5fe0b67239c9cc9fbaeb6dfa3a3dcbe23730"
+    },
+    {
+      "language": "crk-CA",
+      "displayName": "Plains Cree",
+      "nativeName": "ᓀᐦᐃᔭᐍᐏᐣ / nêhiyawêwin",
+      "family": "Algic (Algonquian)",
+      "tier": "standard",
+      "wordCount": 767,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "English Wiktionary"
+      ],
+      "affFile": "crk-CA.aff",
+      "dicFile": "crk-CA.dic",
+      "affSha256": "04429a9f78e5c2712e2ce17c63de3fa2e895a9178198e59497347088ab8fb43e",
+      "dicSha256": "66af5d3ac0851c52b50814ac93e384b7a49d2333ac2758aa8e63d0f6256e9302"
+    },
+    {
+      "language": "dak-US",
+      "displayName": "Dakota",
+      "nativeName": "Dakhótiyapi",
+      "family": "Siouan",
+      "tier": "standard",
+      "wordCount": 579,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "English Wiktionary"
+      ],
+      "affFile": "dak-US.aff",
+      "dicFile": "dak-US.dic",
+      "affSha256": "4e20dc60b5f348ea805b138387fcc705a8e4d38ecb9456bb0b75823ce70879b6",
+      "dicSha256": "b2e32b145be9126e997b249b9f74739847506613f14687c66541af23aabad6bf"
+    },
+    {
+      "language": "ess-US",
+      "displayName": "Siberian / St. Lawrence Yupik",
+      "nativeName": "Yupigestun",
+      "family": "Inuit-Yupik-Unangan",
+      "tier": "standard",
+      "wordCount": 1093,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "UniversalDependencies/UD_Yupik-SLI"
+      ],
+      "affFile": "ess-US.aff",
+      "dicFile": "ess-US.dic",
+      "affSha256": "a0ded4684be0a899a0bd4f82e8e6410cad6ea365da3ddc0916ff4b0f0b8977ec",
+      "dicSha256": "45dc36e9a13810c2fb25339731c8285529f5efef25b7fac212dc61eefcb709a6"
+    },
+    {
+      "language": "hdn-CA",
+      "displayName": "Northern Haida (Core Lexicon)",
+      "nativeName": "X̱aat Kíl",
+      "family": "Haida",
+      "tier": "core",
+      "wordCount": 322,
+      "license": "CC-BY-4.0",
+      "sources": [
+        "Intercontinental Dictionary Series (IDS)"
+      ],
+      "affFile": "hdn-CA.aff",
+      "dicFile": "hdn-CA.dic",
+      "affSha256": "f277b64be9373b8d09b667e852c3050edde15c0fba7f89700a290455c5acd78c",
+      "dicSha256": "cdec51b04f4ea34b3e9799dfa0853bd6ec537af3abfed489a879143f65917efb"
+    },
+    {
+      "language": "hop-US",
+      "displayName": "Hopi (Core Lexicon)",
+      "nativeName": "Hopilàvayi",
+      "family": "Uto-Aztecan",
+      "tier": "core",
+      "wordCount": 326,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "English Wiktionary"
+      ],
+      "affFile": "hop-US.aff",
+      "dicFile": "hop-US.dic",
+      "affSha256": "5795eb54a0a4f2922e654dc15d53072afb63ab508bd10198ff920d6a0cb6561a",
+      "dicSha256": "c7c1a8ce452f58db6171c129e2f8f1d2661ad13986bbf1c1a40a71937fe4be07"
+    },
+    {
+      "language": "iu-CA",
+      "displayName": "Inuktitut",
+      "nativeName": "ᐃᓄᒃᑎᑐᑦ",
+      "family": "Inuit-Yupik-Unangan",
+      "tier": "standard",
+      "wordCount": 528,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "English Wiktionary"
+      ],
+      "affFile": "iu-CA.aff",
+      "dicFile": "iu-CA.dic",
+      "affSha256": "bb811ee0205ea1deab994cb4b692c395c8b94355f4a92960e87134c9e7068152",
+      "dicSha256": "08babe080ed561285aaecc83429256c7939eada6f5e4fbb0ab70d4cb302c3dc0"
+    },
+    {
+      "language": "kl-GL",
+      "displayName": "Kalaallisut (Greenlandic)",
+      "nativeName": "Kalaallisut",
+      "family": "Inuit-Yupik-Unangan",
+      "tier": "standard",
+      "wordCount": 41011,
+      "license": "CC-BY-SA-4.0 / GPL-3.0",
+      "sources": [
+        "giellalt/lang-kal",
+        "English Wiktionary"
+      ],
+      "affFile": "kl-GL.aff",
+      "dicFile": "kl-GL.dic",
+      "affSha256": "df5a01efd59f447ce9dac768333e8b38add6139b0a0d3a4d9a804d963ea4497b",
+      "dicSha256": "679017325bc9481d5e7f80568afca3df58562b1ca563adc772fce0c070c74e2a"
+    },
+    {
+      "language": "lkt-US",
+      "displayName": "Lakota",
+      "nativeName": "Lakȟótiyapi",
+      "family": "Siouan",
+      "tier": "standard",
+      "wordCount": 797,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "English Wiktionary"
+      ],
+      "affFile": "lkt-US.aff",
+      "dicFile": "lkt-US.dic",
+      "affSha256": "253175f6ba54dce8a5c38a3b135ab9e1f00a44f0518772e3ef1bd595230aab31",
+      "dicSha256": "3c24f80da5fb8627a238a4255403b90e54d56881b4be6a238b07eab45c738629"
+    },
+    {
+      "language": "lut-US",
+      "displayName": "Lushootseed",
+      "nativeName": "dxʷləšucid",
+      "family": "Salishan",
+      "tier": "standard",
+      "wordCount": 1187,
+      "license": "CC-BY-SA-4.0 / LGPL-3.0",
+      "sources": [
+        "giellalt/lang-lut",
+        "English Wiktionary"
+      ],
+      "affFile": "lut-US.aff",
+      "dicFile": "lut-US.dic",
+      "affSha256": "a1ded8bc5c2c116f096c50e154882a7748c7b711edca5029aacab7663cb7b491",
+      "dicSha256": "5d104bfeb6ecaf9293daa54208d6f3f4d90af53e091d9c29358ed0962fd0b5aa"
+    },
+    {
+      "language": "moh-CA",
+      "displayName": "Mohawk",
+      "nativeName": "Kanienʼkéha",
+      "family": "Iroquoian",
+      "tier": "standard",
+      "wordCount": 837,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "English Wiktionary"
+      ],
+      "affFile": "moh-CA.aff",
+      "dicFile": "moh-CA.dic",
+      "affSha256": "7f484395d446a4ea8e70b2083cb51442572fdf328902b2608041ec79bee135bc",
+      "dicSha256": "8ca21aa2f7768b6dbbd58dc8eab976f553448ee4893a8744feefa7fff311fce3"
+    },
+    {
+      "language": "nci-MX",
+      "displayName": "Classical Nahuatl",
+      "nativeName": "Nāhuatlahtōlli",
+      "family": "Uto-Aztecan",
+      "tier": "standard",
+      "wordCount": 4369,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "English Wiktionary"
+      ],
+      "affFile": "nci-MX.aff",
+      "dicFile": "nci-MX.dic",
+      "affSha256": "b5a82c26bcefcda1db0cdc8df06337574998f838df422dc926098108c780ca2c",
+      "dicSha256": "283d3fe0f37c107722ce330d73691cf3a302fa2157fda2b51249dc4247802e0e"
+    },
+    {
+      "language": "nhi-MX",
+      "displayName": "Western Sierra Puebla Nahuatl",
+      "nativeName": "Nahuatl",
+      "family": "Uto-Aztecan",
+      "tier": "standard",
+      "wordCount": 6444,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "UniversalDependencies/UD_Western_Sierra_Puebla_Nahuatl-MesoTree"
+      ],
+      "affFile": "nhi-MX.aff",
+      "dicFile": "nhi-MX.dic",
+      "affSha256": "243835f6c6d47cea7e5724a4b4e002c822330937d1a5ea70fcae1ea0e89ed53f",
+      "dicSha256": "283cb21f67958d1b4357eb5d3df7bb86a160ddb2aadfd9938069ed0705bc4242"
+    },
+    {
+      "language": "nhn-MX",
+      "displayName": "Central Nahuatl",
+      "nativeName": "Nawatl",
+      "family": "Uto-Aztecan",
+      "tier": "standard",
+      "wordCount": 1784,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "English Wiktionary"
+      ],
+      "affFile": "nhn-MX.aff",
+      "dicFile": "nhn-MX.dic",
+      "affSha256": "68628fd19bea9ad378945a969530f806a03ab25423e9bebd5e99a0490b657a2a",
+      "dicSha256": "19e0853dada8f9046c3b32eb892a820654638ba2836cfd3b59c816c6c09e4512"
+    },
+    {
+      "language": "nuk-CA",
+      "displayName": "Nuu-chah-nulth (Core Lexicon)",
+      "nativeName": "Nuučaan̓uł",
+      "family": "Wakashan",
+      "tier": "core",
+      "wordCount": 309,
+      "license": "CC-BY-4.0",
+      "sources": [
+        "Intercontinental Dictionary Series (IDS)"
+      ],
+      "affFile": "nuk-CA.aff",
+      "dicFile": "nuk-CA.dic",
+      "affSha256": "b58af96799f801cc125bff3be89c1d254062c05e941878e1ebac035c0ac99473",
+      "dicSha256": "d0633a17d5ff35db2a87ffdbe6f4fb09417a7cd8f24a2ea6ccf5c74b727aaf10"
+    },
+    {
+      "language": "nv-US",
+      "displayName": "Navajo",
+      "nativeName": "Diné bizaad",
+      "family": "Athabaskan (Na-Dene)",
+      "tier": "standard",
+      "wordCount": 28190,
+      "license": "CC-BY-SA-3.0 / CC-BY-SA-4.0",
+      "sources": [
+        "unimorph/nav",
+        "English Wiktionary"
+      ],
+      "affFile": "nv-US.aff",
+      "dicFile": "nv-US.dic",
+      "affSha256": "e2419b69540383d1a3e377bd71ec8ec9889e245b840b78ff25ade2bd44689509",
+      "dicSha256": "64f73659e05ed9aaeb3fe5ab141dd0d995039096141b7e7140e903f459599cc3"
+    },
+    {
+      "language": "oj-CA",
+      "displayName": "Ojibwe",
+      "nativeName": "Anishinaabemowin",
+      "family": "Algic (Algonquian)",
+      "tier": "standard",
+      "wordCount": 1552,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "English Wiktionary"
+      ],
+      "affFile": "oj-CA.aff",
+      "dicFile": "oj-CA.dic",
+      "affSha256": "2f04b407950fcc69fe0da5544c18d31c3a6d69e5bd8b1756aa2e40506007b57c",
+      "dicSha256": "a3320b9053be4ae0a6cc5180b50fbac9b792756ab95240aec6219ac09bd425e1"
+    },
+    {
+      "language": "quc-GT",
+      "displayName": "K'iche'",
+      "nativeName": "Qatzijob'al",
+      "family": "Mayan",
+      "tier": "standard",
+      "wordCount": 7880,
+      "license": "CC-BY-SA-4.0 / GPL-3.0",
+      "sources": [
+        "apertium/apertium-quc",
+        "UniversalDependencies/UD_Kiche-IU",
+        "English Wiktionary"
+      ],
+      "affFile": "quc-GT.aff",
+      "dicFile": "quc-GT.dic",
+      "affSha256": "5e02f5c5aa0b76b7979d84013688f0825fc4f892c84357fffa897c8ae55c7fd3",
+      "dicSha256": "056879503b2732ae4f25f8a71da7a11e0d3776dfd5c48207fcff375e5fb9a082"
+    },
+    {
+      "language": "sei-MX",
+      "displayName": "Seri",
+      "nativeName": "Cmiique Iitom",
+      "family": "Isolate (Seri)",
+      "tier": "standard",
+      "wordCount": 709,
+      "license": "CC-BY-4.0",
+      "sources": [
+        "Intercontinental Dictionary Series (IDS)"
+      ],
+      "affFile": "sei-MX.aff",
+      "dicFile": "sei-MX.dic",
+      "affSha256": "ad92db074e254c9cbface00a8613502921969b7794fde52430bd4477ce966fcc",
+      "dicSha256": "8d3333f76f3994afd1fa360a17c487457f6604d7930e3bd3c6e250e5b8104c4a"
+    },
+    {
+      "language": "tli-US",
+      "displayName": "Tlingit",
+      "nativeName": "Lingít",
+      "family": "Na-Dene",
+      "tier": "standard",
+      "wordCount": 1329,
+      "license": "CC-BY-4.0 / CC-BY-SA-4.0",
+      "sources": [
+        "English Wiktionary",
+        "Intercontinental Dictionary Series (IDS)"
+      ],
+      "affFile": "tli-US.aff",
+      "dicFile": "tli-US.dic",
+      "affSha256": "9722ef59835d391a16fa8ed0b436d0e83faba4f5a540ee3147fb06129ef75652",
+      "dicSha256": "09f5eff52a88909f7b3d3543fed70cb84a007fd02edc9bde891af72b07d1d873"
+    },
+    {
+      "language": "twf-US",
+      "displayName": "Taos (Core Lexicon)",
+      "nativeName": "Təotho",
+      "family": "Kiowa-Tanoan",
+      "tier": "core",
+      "wordCount": 416,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "English Wiktionary"
+      ],
+      "affFile": "twf-US.aff",
+      "dicFile": "twf-US.dic",
+      "affSha256": "4427e7d998fb7c8f1f14ff54a658cca62a3273519f1ca64b13dee72b34b9edf4",
+      "dicSha256": "145e3498369f30b30247e02eb74f40b86fc15621b94e80228558eb80e799c53a"
+    },
+    {
+      "language": "yua-MX",
+      "displayName": "Yucatec Maya",
+      "nativeName": "Maaya t'aan",
+      "family": "Mayan",
+      "tier": "standard",
+      "wordCount": 1134,
+      "license": "CC-BY-SA-4.0 / GPL-3.0",
+      "sources": [
+        "apertium/apertium-yua",
+        "English Wiktionary"
+      ],
+      "affFile": "yua-MX.aff",
+      "dicFile": "yua-MX.dic",
+      "affSha256": "921eefc4b1fd980d73eadfdb486b8397b2e325ead53151984e4bc9dc9d44d715",
+      "dicSha256": "c7a4108283d5e70d66988a713e2992836591319866bb693abba2693514770a65"
+    },
+    {
+      "language": "zun-US",
+      "displayName": "Zuni",
+      "nativeName": "Shiwi'ma",
+      "family": "Isolate (Zuni)",
+      "tier": "standard",
+      "wordCount": 678,
+      "license": "CC-BY-4.0",
+      "sources": [
+        "Intercontinental Dictionary Series (IDS)"
+      ],
+      "affFile": "zun-US.aff",
+      "dicFile": "zun-US.dic",
+      "affSha256": "ad608db1bef64b87fab53992183bb5f45b0118a0750f0945747d6094f9336140",
+      "dicSha256": "1613d5414626ccf7f6dac3244487832efe23ec2a32991068902764de568e7ce8"
+    }
+  ]
+}

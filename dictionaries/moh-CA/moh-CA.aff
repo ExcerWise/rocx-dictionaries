@@ -1,0 +1,9 @@
+SET UTF-8
+TRY naktehsoiwróáéíàòèìKASRTWOmbEpyÁ
+WORDCHARS '-’ʼꞌ̨̣̱́̃̄̌̓:꞉
+
+ICONV 4
+ICONV ’ '
+ICONV ʼ '
+ICONV ꞌ '
+ICONV ꞉ :
