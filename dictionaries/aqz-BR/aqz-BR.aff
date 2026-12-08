@@ -1,0 +1,23 @@
+SET UTF-8
+TRY akeotiprmɨnwjbõãẽuKghAĩEfPTBMUdxy
+WORDCHARS '-’ʼꞌ̃ʔ
+
+ICONV 9
+ICONV ’ '
+ICONV ʼ '
+ICONV ꞌ '
+ICONV ã ã
+ICONV ẽ ẽ
+ICONV ĩ ĩ
+ICONV õ õ
+ICONV ũ ũ
+ICONV ỹ ỹ
+
+MAP 7
+MAP aáãAÁÃ
+MAP eéẽEÉẼ
+MAP iíĩIÍĨ
+MAP gg̃GG̃
+MAP oóõOÓÕ
+MAP uúũUÚŨ
+MAP yýỹYÝỸ

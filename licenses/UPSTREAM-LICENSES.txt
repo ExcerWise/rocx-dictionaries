@@ -1,0 +1,5 @@
+Each upstream dataset retains its original open license as recorded in ../sources.json and ../ATTRIBUTION.md:
+- Creative Commons Attribution 4.0 International (CC-BY-4.0): https://creativecommons.org/licenses/by/4.0/legalcode
+- Creative Commons Attribution-ShareAlike 4.0 International (CC-BY-SA-4.0): https://creativecommons.org/licenses/by-sa/4.0/legalcode
+- Mozilla Public License 2.0 (MPL-2.0): https://www.mozilla.org/en-US/MPL/2.0/
+- GNU LGPL v3+ / GFDL v1.2+ (LibreOffice gug): https://www.gnu.org/licenses/

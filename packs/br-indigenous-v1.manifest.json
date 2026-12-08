@@ -1,0 +1,229 @@
+{
+  "id": "pack-br-indigenous",
+  "version": 1,
+  "displayName": "Brazilian Indigenous Languages (13 languages)",
+  "licenseSummary": "CC-BY-4.0 / CC-BY-SA-4.0 / GFDL-1.2+ / LGPL-3.0+ / MPL-2.0",
+  "languageCount": 13,
+  "totalWords": 23421,
+  "members": [
+    {
+      "language": "apu-BR",
+      "displayName": "Apurinã",
+      "nativeName": "Popũkare",
+      "family": "Arawakan",
+      "tier": "standard",
+      "wordCount": 569,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "UniversalDependencies/UD_Apurina-UFPA",
+        "English Wiktionary"
+      ],
+      "affFile": "apu-BR.aff",
+      "dicFile": "apu-BR.dic",
+      "affSha256": "6634c79d605c126d350801a8e4733fc05556c75c26091a1eab838adeac8f0abd",
+      "dicSha256": "1c922b2cfe8dda40f06890665424be30393c58cd9b6aba3c63468253a9b6bbfc"
+    },
+    {
+      "language": "aqz-BR",
+      "displayName": "Akuntsú (Core Lexicon)",
+      "nativeName": "Akuntsú",
+      "family": "Tupian (Tuparí)",
+      "tier": "core",
+      "wordCount": 495,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "UniversalDependencies/UD_Akuntsu-TuDeT"
+      ],
+      "affFile": "aqz-BR.aff",
+      "dicFile": "aqz-BR.dic",
+      "affSha256": "005a8688f8d0ee5acc3f2d3de7d8ac160d7c231bdf81712f083b5a66a24f696b",
+      "dicSha256": "2ab4ee6f48b3572162600add3671870ea263c842130da43c41e47f22b31b5aba"
+    },
+    {
+      "language": "arr-BR",
+      "displayName": "Karo (Arara)",
+      "nativeName": "Itogapuk",
+      "family": "Tupian (Ramarama)",
+      "tier": "standard",
+      "wordCount": 763,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "UniversalDependencies/UD_Karo-TuDeT"
+      ],
+      "affFile": "arr-BR.aff",
+      "dicFile": "arr-BR.dic",
+      "affSha256": "d8246ca78ec35b9fb0436fb4cf59ceee2e31ea070ea2eba3db653b66b588d9ef",
+      "dicSha256": "e2910731218511b9d2a5714b93abb531c4830e59bf0d034d7fff333c4e789cc8"
+    },
+    {
+      "language": "gub-BR",
+      "displayName": "Guajajara (Tenetehára)",
+      "nativeName": "Zeenget",
+      "family": "Tupi-Guaraní",
+      "tier": "standard",
+      "wordCount": 1400,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "UniversalDependencies/UD_Guajajara-TuDeT"
+      ],
+      "affFile": "gub-BR.aff",
+      "dicFile": "gub-BR.dic",
+      "affSha256": "0cdef33e20111c93866a34c4edc26e400e286f0e2cfaf59873a04b11ae9fdd47",
+      "dicSha256": "ce927dc35acfe89bd0b3962b5f8f34684e206e297f2ff716ce4f0d229e5568d0"
+    },
+    {
+      "language": "gug",
+      "displayName": "Guaraní",
+      "nativeName": "Avañe'ẽ",
+      "family": "Tupi-Guaraní",
+      "tier": "standard",
+      "wordCount": 4215,
+      "license": "GFDL-1.2+ / LGPL-3.0+ / MPL-2.0",
+      "sources": [
+        "LibreOffice/dictionaries (gug)"
+      ],
+      "affFile": "gug.aff",
+      "dicFile": "gug.dic",
+      "affSha256": "0efffa1630f5f6c2b018361131ea542874b410da5d6ac914f74c2fbaf7e4a8ff",
+      "dicSha256": "4739876b6333d6a0d99eccbd790524c197ac1adca44cbe926add424b16c26642"
+    },
+    {
+      "language": "gun-BR",
+      "displayName": "Mbyá Guaraní",
+      "nativeName": "Mbyá Ayvu",
+      "family": "Tupi-Guaraní",
+      "tier": "standard",
+      "wordCount": 810,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "UniversalDependencies/UD_Mbya_Guarani-Thomas",
+        "English Wiktionary"
+      ],
+      "affFile": "gun-BR.aff",
+      "dicFile": "gun-BR.dic",
+      "affSha256": "df9dbc9ba9ce9a57a94322115710f1ebf3e775fc01f4982ec20056500e0aaba5",
+      "dicSha256": "e5e01d5c54887c5ef7387227a33e3be08cd81d6169cdcb18b9e3fd307e36ddcc"
+    },
+    {
+      "language": "kgp-BR",
+      "displayName": "Kaingang",
+      "nativeName": "Kanhgág",
+      "family": "Macro-Jê",
+      "tier": "standard",
+      "wordCount": 4207,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "English Wiktionary",
+        "Portuguese Wiktionary",
+        "Wikimedia Incubator (Wp/kgp/)"
+      ],
+      "affFile": "kgp-BR.aff",
+      "dicFile": "kgp-BR.dic",
+      "affSha256": "d651097c629913d8d1b82ec2ba7f29ee35c2cda94101fb31d360542dbc04ca32",
+      "dicSha256": "de184f0eb55c2eedfab4dfdd72e7e58f4d9d16515a378fae0dcd533b210c3cac"
+    },
+    {
+      "language": "mbc-BR",
+      "displayName": "Macushi",
+      "nativeName": "Pemon (Macuxi)",
+      "family": "Cariban",
+      "tier": "standard",
+      "wordCount": 598,
+      "license": "CC-BY-4.0 / CC-BY-SA-4.0",
+      "sources": [
+        "English Wiktionary",
+        "Intercontinental Dictionary Series (IDS)"
+      ],
+      "affFile": "mbc-BR.aff",
+      "dicFile": "mbc-BR.dic",
+      "affSha256": "96cd681381acac1fa6709801405e8c4dd778c4b20e7e36d53c4e686f744c41e1",
+      "dicSha256": "f62273077995e6cc1e0e4c60885a02ec080d8bc4703bef9b849618182c62c87f"
+    },
+    {
+      "language": "myu-BR",
+      "displayName": "Mundurukú (Core Lexicon)",
+      "nativeName": "Wuy Jugu",
+      "family": "Tupian (Mundurukú)",
+      "tier": "core",
+      "wordCount": 491,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "UniversalDependencies/UD_Munduruku-TuDeT",
+        "English Wiktionary"
+      ],
+      "affFile": "myu-BR.aff",
+      "dicFile": "myu-BR.dic",
+      "affSha256": "38d1c1edbe1f795935ef0768efb884b505f5acffcd7cb0e3e89f4a13a8d537f5",
+      "dicSha256": "d85cd4d06f30c46d2f2d89ef768ccde8d878ed5f97ec34a9384606b31dce21d1"
+    },
+    {
+      "language": "tpn-BR",
+      "displayName": "Tupinambá (Old Tupi)",
+      "nativeName": "Abá-nhe'enga",
+      "family": "Tupi-Guaraní",
+      "tier": "standard",
+      "wordCount": 3149,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "UniversalDependencies/UD_Tupinamba-TuDeT",
+        "English Wiktionary",
+        "Portuguese Wiktionary"
+      ],
+      "affFile": "tpn-BR.aff",
+      "dicFile": "tpn-BR.dic",
+      "affSha256": "42ccd813444aa1f008c5d96b25fafd3b042c1e06043417fdf93af6f23e79a28d",
+      "dicSha256": "e1e45220c4039ce227a5926b4c6639a543ef1cd307cff233f4daa20327d9e678"
+    },
+    {
+      "language": "wau-BR",
+      "displayName": "Waurá",
+      "nativeName": "Wauja",
+      "family": "Arawakan",
+      "tier": "standard",
+      "wordCount": 864,
+      "license": "CC-BY-4.0",
+      "sources": [
+        "Intercontinental Dictionary Series (IDS)"
+      ],
+      "affFile": "wau-BR.aff",
+      "dicFile": "wau-BR.dic",
+      "affSha256": "f484ed0780e6ef057cc6fbe0242bb6b7d6f331869df8d25bf992d42c8346724e",
+      "dicSha256": "cf38f908594609b252464d33ee5f7f3c6244301484d5ee6a4ea6490568bba251"
+    },
+    {
+      "language": "waw-BR",
+      "displayName": "Wai Wai",
+      "nativeName": "Waiwai",
+      "family": "Cariban",
+      "tier": "standard",
+      "wordCount": 689,
+      "license": "CC-BY-4.0",
+      "sources": [
+        "Intercontinental Dictionary Series (IDS)"
+      ],
+      "affFile": "waw-BR.aff",
+      "dicFile": "waw-BR.dic",
+      "affSha256": "142f79319b0e96c8a5a3ec4fa9c2578c2d17480dd8159168d045f6335b0cae72",
+      "dicSha256": "bcb370deb6d84f7bde7f51f48b90d258a86ddcfb241217f4d7cf8c1bb78ba79c"
+    },
+    {
+      "language": "yrl-BR",
+      "displayName": "Nheengatu",
+      "nativeName": "Nheengatu",
+      "family": "Tupi-Guaraní",
+      "tier": "standard",
+      "wordCount": 5171,
+      "license": "CC-BY-SA-4.0",
+      "sources": [
+        "English Wiktionary",
+        "Portuguese Wiktionary",
+        "Wikimedia Incubator (Wt/yrl/)",
+        "Wikimedia Incubator (Wp/yrl/)"
+      ],
+      "affFile": "yrl-BR.aff",
+      "dicFile": "yrl-BR.dic",
+      "affSha256": "b905f0d63187bedeb01d62bb3e0561798d4eb784e52d7fbd453e568aaaeb590b",
+      "dicSha256": "cf576d82492743623952fcfe50838c7bb4aba4e0627eba63d2cec41fb21cd001"
+    }
+  ]
+}
